@@ -1,0 +1,31 @@
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+
+# Editor and system files
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.local
+
+# LiveKit and model files
+*.imx
+KMS/logs/
+
+# UV cache & lock files
+.uv/
+uv.lock
